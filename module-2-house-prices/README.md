@@ -102,9 +102,10 @@ print(f"Оценка стоимости: {predict_price(house, model, scaler, fe
 # Оценка стоимости: 164,233 $
 ```
 
-> **Важно:** репозиторий пока не опубликован, поэтому в разделе 11 ноутбука
-> срабатывает graceful fallback на локальные файлы из `models/`. После публикации
-> те же raw-ссылки начнут отдавать артефакты, и код заработает без изменений.
+> **Проверено:** раздел 11 ноутбука скачивает `best_model.pkl`, `scaler.pkl` и
+> `feature_cols.json` по raw-ссылкам GitHub (HTTP 200) и получает те же прогнозы,
+> что и локальная модель. Если сеть недоступна, предусмотрен graceful fallback
+> на файлы из `models/`.
 
 ## Структура модуля
 
@@ -145,15 +146,9 @@ module-2-house-prices/
 
 ```bash
 cd module-2-house-prices
-../.venv312/bin/pip install -r requirements.txt
-export MPLCONFIGDIR="$PWD/../.mplcache" \
-       IPYTHONDIR="$PWD/../.ipython" \
-       JUPYTER_CONFIG_DIR="$PWD/../.jupyter/config" \
-       JUPYTER_DATA_DIR="$PWD/../.jupyter/data" \
-       JUPYTER_RUNTIME_DIR="$PWD/../.jupyter/runtime" \
-       DYLD_LIBRARY_PATH=/opt/homebrew/opt/libomp/lib
-../.venv312/bin/jupyter nbconvert --to notebook --execute --inplace notebook.ipynb \
-  --ExecutePreprocessor.timeout=1800
+python -m venv .venv && source .venv/bin/activate   # Windows: .venv\Scripts\activate
+pip install -r requirements.txt
+jupyter notebook notebook.ipynb                     # Kernel → Restart & Run All
 ```
 
 Ноутбук идемпотентен: повторный запуск перезаписывает `models/*`, `examples/*.png`,
