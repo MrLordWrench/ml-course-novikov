@@ -13,6 +13,8 @@
 | Decision Tree | 0.7877 | 0.7818 | 0.6232 | 0.6935 | 0.8194 | 0.001 |
 | **Random Forest** | **0.8268** | **0.8393** | 0.6812 | 0.7520 | **0.8547** | 0.145 |
 
+**Скриншот метрик для сдачи:** [`examples/metrics_snapshot.png`](./examples/metrics_snapshot.png)
+
 - **Лучшая модель:** Random Forest (ROC-AUC = **0.8547**); Logistic Regression практически не отстаёт (0.8482) и выигрывает в интерпретируемости.
 - **Тестовая выборка:** 179 объектов (20 % train, `stratify=y`, `random_state=42`).
 - **Признаки:** 11 после Feature Engineering и кодирования.

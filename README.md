@@ -29,7 +29,7 @@
 | 2 | House Prices (1460 × 81) | Lasso (α = 0.003) | **R² = 0.9038** (log), **R² = 0.9354** ($), RMSE = $17 518 | 2026-12-03 |
 | 3 | Telco Customer Churn (7043 × 21) | LightGBM + Optuna | **ROC-AUC = 0.8457** (CV 0.8486), Recall = 0.8048 | 2026-12-03 |
 
-Подробные таблицы по всем моделям — в README каждого модуля и в `models/metrics.json`.
+Подробные таблицы по всем моделям — в README каждого модуля и в `models/metrics.json`. Скриншоты метрик для сдачи: [Модуль 1](./module-1-titanic/examples/metrics_snapshot.png), [Модуль 2](./module-2-house-prices/examples/metrics_snapshot.png), [Модуль 3](./module-3-churn/examples/metrics_snapshot.png).
 
 ## 🧩 Что внутри каждого модуля
 
