@@ -1,0 +1,23 @@
+{
+  "author": "Новиков Евгений Владимирович",
+  "group": "АСОиУбз-23-1",
+  "email": "novikovev2002@mail.ru",
+  "github": "MrLordWrench",
+  "repo": "https://github.com/MrLordWrench/ml-course-novikov",
+  "module": "module-2-house-prices",
+  "discipline": "Машинное обучение и искусственный интеллект",
+  "submission_date": "2026-12-03",
+  "problem_type": "regression",
+  "target": "SalePrice",
+  "target_transform": "log1p",
+  "best_model": "Lasso",
+  "n_features": 224,
+  "random_state": 42,
+  "test_size": 0.2,
+  "cv_folds": 5,
+  "scaler": "StandardScaler (fit on train only)",
+  "sklearn_version": "1.9.1",
+  "pandas_version": "3.1.2",
+  "numpy_version": "2.5.5",
+  "trained_at": "2026-12-03T17:22:23"
+}
