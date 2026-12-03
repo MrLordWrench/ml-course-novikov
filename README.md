@@ -16,10 +16,6 @@
 | 1 | `module-1-titanic` | Введение в Data Science и EDA | Бинарная классификация (Titanic) | ✅ Готово | [Открыть](./module-1-titanic/) |
 | 2 | `module-2-house-prices` | Предобработка данных и регрессия | Регрессия (House Prices) | ✅ Готово | [Открыть](./module-2-house-prices/) |
 | 3 | `module-3-churn` | Ансамблевые методы | Классификация (Customer Churn) | ✅ Готово | [Открыть](./module-3-churn/) |
-| 4 | `module-4-features` | Инженерия признаков | — | ⏳ Ожидается | — |
-| 5 | `module-5-timeseries` | Временные ряды | — | ⏳ Ожидается | — |
-| 6 | `module-6-neural` | Нейросетевые архитектуры | — | ⏳ Ожидается | — |
-| 7 | `module-7-mlops` | MLOps и деплой | — | ⏳ Ожидается | — |
 
 ## 📊 Сводная таблица результатов
 
