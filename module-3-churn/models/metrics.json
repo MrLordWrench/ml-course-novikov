@@ -1,0 +1,109 @@
+{
+  "models": {
+    "RandomForest": {
+      "accuracy": 0.7963094393186657,
+      "precision": 0.6505190311418685,
+      "recall": 0.5026737967914439,
+      "f1": 0.5671191553544495,
+      "roc_auc": 0.835012529385931,
+      "train_time_sec": 0.32768812500034983,
+      "train_roc_auc": 0.9944179721242024
+    },
+    "XGBoost": {
+      "accuracy": 0.7977288857345636,
+      "precision": 0.6498316498316499,
+      "recall": 0.516042780748663,
+      "f1": 0.5752608047690015,
+      "roc_auc": 0.8408173809708337,
+      "train_time_sec": 0.1800653330010391,
+      "train_roc_auc": 0.9242590870268214
+    },
+    "LightGBM": {
+      "accuracy": 0.8005677785663591,
+      "precision": 0.6565656565656566,
+      "recall": 0.5213903743315508,
+      "f1": 0.5812220566318927,
+      "roc_auc": 0.8425379110801107,
+      "train_time_sec": 0.30181687500044063,
+      "train_roc_auc": 0.914780362341735
+    },
+    "CatBoost": {
+      "accuracy": 0.7970191625266146,
+      "precision": 0.6447368421052632,
+      "recall": 0.5240641711229946,
+      "f1": 0.5781710914454278,
+      "roc_auc": 0.8374137797411454,
+      "train_time_sec": 0.7241583750001155,
+      "train_roc_auc": 0.9515768515652966
+    },
+    "MLP": {
+      "accuracy": 0.7934705464868701,
+      "precision": 0.6387959866220736,
+      "recall": 0.5106951871657754,
+      "f1": 0.5676077265973254,
+      "roc_auc": 0.8405409594667907,
+      "train_time_sec": 0.12881545900017954,
+      "train_roc_auc": 0.8541291297964302
+    }
+  },
+  "tuned_lightgbm": {
+    "accuracy": 0.7402413058907026,
+    "precision": 0.5067340067340067,
+    "recall": 0.8048128342245989,
+    "f1": 0.621900826446281,
+    "roc_auc": 0.845728383580046,
+    "train_time_sec": 0.10628037499918719,
+    "train_roc_auc": 0.8645401721612106,
+    "cv_roc_auc": 0.8485520961195444
+  },
+  "best_model": "LightGBM tuned (class_weight=balanced)",
+  "best_roc_auc": 0.845728383580046,
+  "best_cv_roc_auc": 0.8485520961195444,
+  "baseline_lightgbm_roc_auc": 0.8425379110801107,
+  "best_params": {
+    "n_estimators": 300,
+    "learning_rate": 0.016706515115897033,
+    "num_leaves": 40,
+    "max_depth": 3,
+    "min_child_samples": 30,
+    "subsample": 0.8759407081258019,
+    "colsample_bytree": 0.8608394825980669,
+    "reg_alpha": 2.233849698603101,
+    "reg_lambda": 0.02092184498470605
+  },
+  "n_trials": 30,
+  "tuning_time_sec": 28.22258283299925,
+  "random_state": 42,
+  "test_size": 0.2,
+  "n_features": 25,
+  "features": [
+    "gender",
+    "SeniorCitizen",
+    "Partner",
+    "Dependents",
+    "tenure",
+    "PhoneService",
+    "MultipleLines",
+    "InternetService",
+    "OnlineSecurity",
+    "OnlineBackup",
+    "DeviceProtection",
+    "TechSupport",
+    "StreamingTV",
+    "StreamingMovies",
+    "Contract",
+    "PaperlessBilling",
+    "PaymentMethod",
+    "MonthlyCharges",
+    "TotalCharges",
+    "TenureYears",
+    "AvgMonthlyCharge",
+    "IsNewClient",
+    "NumServices",
+    "HasSecurity",
+    "HasTechSupport"
+  ],
+  "target": "Churn",
+  "positive_class": "Yes",
+  "trained_at": "2026-12-03T17:09:46"
+}
