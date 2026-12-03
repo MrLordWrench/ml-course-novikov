@@ -1,0 +1,14 @@
+{
+  "author": "Новиков Евгений Владимирович",
+  "group": "АСОиУбз-23-1",
+  "random_state": 42,
+  "test_size": 0.2,
+  "scaling": "StandardScaler для Logistic Regression, деревья без масштабирования",
+  "feature_engineering": [
+    "Family_Size",
+    "Is_Alone",
+    "Fare_Log",
+    "Title"
+  ],
+  "best_model": "Random Forest"
+}

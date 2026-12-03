@@ -1,0 +1,36 @@
+{
+  "dataset": "Titanic - Machine Learning from Disaster",
+  "task": "binary classification",
+  "n_train": 891,
+  "n_test_holdout": 179,
+  "n_features": 11,
+  "target": "Survived",
+  "models": {
+    "logistic_regression": {
+      "accuracy": 0.8212,
+      "precision": 0.7937,
+      "recall": 0.7246,
+      "f1": 0.7576,
+      "roc_auc": 0.8482,
+      "train_time_sec": 0.00238
+    },
+    "decision_tree": {
+      "accuracy": 0.7877,
+      "precision": 0.7818,
+      "recall": 0.6232,
+      "f1": 0.6935,
+      "roc_auc": 0.8194,
+      "train_time_sec": 0.00106
+    },
+    "random_forest": {
+      "accuracy": 0.8268,
+      "precision": 0.8393,
+      "recall": 0.6812,
+      "f1": 0.752,
+      "roc_auc": 0.8547,
+      "train_time_sec": 0.14269
+    }
+  },
+  "best_model": "Random Forest",
+  "trained_at": "2026-12-03"
+}
