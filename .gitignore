@@ -1,0 +1,55 @@
+# ==== Python ====
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+
+# ==== Jupyter ====
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+.ipython/
+.jupyter/
+
+# ==== Виртуальные окружения и инструменты сборки ====
+.venv/
+.venv*/
+venv/
+env/
+.uv
+.uv-cache/
+.uv-python/
+.conda-pkgs/
+.home/
+.brew-cache/
+.mplcache/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ==== Данные и тяжёлые артефакты ====
+# Датасеты курса небольшие (< 1 МБ каждый) и нужны для воспроизведения,
+# поэтому они НЕ игнорируются. Игнорируем только крупные выгрузки.
+*.zip
+*.tar.gz
+*.7z
+data/*.zip
+kaggle.json
+
+# ==== ОС и редакторы ====
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# ==== Локальные секреты ====
+.env
+.env.*
+*.pem
+*.key
+
+# ==== Логи и временные файлы ====
+*.log
+*.tmp
+submission_local.csv
